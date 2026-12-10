@@ -1,0 +1,65 @@
+{
+  "doc_id": "doc_c4a68ca55d7c88ac",
+  "sha256": "c4a68ca55d7c88accc33b7b7df91df239b57912b1e33c817e5edd835de3b1044",
+  "source_name": "test_vraie_image.pdf",
+  "page_count": 1,
+  "extraction_method": "native",
+  "text_blocks": [
+    {
+      "page": 0,
+      "block_index": 0,
+      "text": "Document avec une vraie image",
+      "bbox": [
+        50.0,
+        32.79999923706055,
+        279.4239807128906,
+        54.784000396728516
+      ]
+    },
+    {
+      "page": 0,
+      "block_index": 1,
+      "text": "Voici le schema ci-dessous :",
+      "bbox": [
+        50.0,
+        67.0999984741211,
+        201.37998962402344,
+        83.58799743652344
+      ]
+    },
+    {
+      "page": 0,
+      "block_index": 2,
+      "text": "Figure 1 : Schema de test avec une image reelle.",
+      "bbox": [
+        50.0,
+        308.17498779296875,
+        289.6679382324219,
+        323.28900146484375
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "doc_c4a68ca55d7c88ac_p0_i0",
+      "page": 0,
+      "bbox": [
+        50.0,
+        106.25,
+        300.0,
+        293.75
+      ],
+      "width": 400,
+      "height": 300,
+      "path": "data\\images\\doc_c4a68ca55d7c88ac\\doc_c4a68ca55d7c88ac_p0_i0.png",
+      "hash": "2e82fbae509608cc5e22c6e17f3bdf5c764730ca5e4fceab74c779402c9b2709",
+      "decorative": false
+    }
+  ],
+  "image_stats": {
+    "total": 1,
+    "kept": 1,
+    "rejected_small": 0,
+    "rejected_repeated": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "documents": 2,
+  "passages": 2,
+  "images": 1,
+  "coverage": {
+    "total": 1,
+    "with_context": 1,
+    "without_context": 0,
+    "coverage": 1.0
+  }
+}
