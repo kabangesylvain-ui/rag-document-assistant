@@ -15,7 +15,7 @@
 ![Docker](https://img.shields.io/badge/Docker-pr%C3%AAt-2496ED?logo=docker&logoColor=white)
 ![Licence](https://img.shields.io/badge/Outils-100%25%20libres-success)
 
-** Domaine AI Agents · Niveau Master / Ingénieur**
+**Domaine AI Agents · Niveau Master / Ingénieur**
 
 *Interroger un corpus documentaire illustré et obtenir une réponse sourcée, avec les passages **et** les figures qui la justifient.*
 
